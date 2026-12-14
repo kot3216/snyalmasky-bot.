@@ -1,0 +1,2 @@
+# snyalmasky-bot.
+snyalmasky-bot
